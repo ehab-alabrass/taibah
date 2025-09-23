@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "58869349496",
+    "project_id": "taibah-5d5f8",
+    "storage_bucket": "taibah-5d5f8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:58869349496:android:4aaced6fa1bfc272e6418d",
+        "android_client_info": {
+          "package_name": "com.taibah.app.taibah"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGj7phqH-r7zcSWbXW3K_bfhg1DYxnpTI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
